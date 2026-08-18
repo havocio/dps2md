@@ -2,7 +2,7 @@ import pathlib
 
 import pytest
 
-from dps2md import DpsParseError, Slide, parse, to_markdown
+from src.dps2md import DpsParseError, Slide, parse, to_markdown
 
 TESTS_DIR = pathlib.Path(__file__).parent
 SAMPLE = TESTS_DIR / "sample.dps"
